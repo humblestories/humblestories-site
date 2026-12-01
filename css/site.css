@@ -48,7 +48,9 @@ header.site {
   display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; justify-content: space-between;
   padding: 22px 0;
 }
-.wordmark { font-family: var(--f-display); font-size: 1.55rem; color: var(--frost); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+.wordmark { display: inline-flex; align-items: center; text-decoration: none; }
+.wordmark img { display: block; height: 30px; width: auto; }
+.hero-mark { display: block; width: 96px; height: auto; margin: 0 0 28px -10px; }
 .wordmark .flash { width: 7px; height: 7px; border-radius: 50%; background: var(--beam); box-shadow: 0 0 10px 2px var(--beam); animation: flash 10s infinite; }
 nav.site { display: flex; gap: 22px; flex-wrap: wrap; }
 nav.site a { color: var(--mist); text-decoration: none; font-size: .92rem; }

@@ -12,8 +12,8 @@ The public site for Humble Stories and the novels of Radley Lowell. Plain HTML a
 | `404.html` | Page for addresses that don't exist |
 | `css/site.css` | All the styling |
 | `js/beam.js` | The lighthouse animation on the book page (one white flash every ten seconds) |
-| `images/` | Web-sized front cover (large and small), the skiff from the back cover, and `og-we-were-good-at-waiting.jpg`, the picture shown when someone shares a link |
-| `favicon.svg` | The little lighthouse in the browser tab |
+| `images/` | The Humble Stories logo (`humble-stories-logo-*.svg`, `humble-stories-mark-*.svg`), web-sized front cover (large and small), the skiff from the back cover, and `og-we-were-good-at-waiting.jpg`, the picture shown when someone shares a link |
+| `favicon.svg` | The Humble Stories book-and-flame icon in the browser tab (`images/apple-touch-icon.png` is the phone home-screen version) |
 | `CNAME` | Tells GitHub Pages to serve the site at humblestories.com |
 
 ## Before launch
