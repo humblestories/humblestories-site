@@ -20,7 +20,7 @@ The public site for Humble Stories and the novels of Radley Lowell. Plain HTML a
 
 1. **Author bio.** `radley-lowell.html` has a `TODO` comment where one or two personal lines can go.
 2. **Release date.** The pages say "Coming 2027". On `we-were-good-at-waiting.html` (header badge and **Release**), on the author page and on the home page, change it to the date, and add buy links when you have them.
-3. **Newsletter.** GitHub Pages can't store email addresses. Make a free list with a newsletter service (for example Buttondown, MailerLite or Kit) and paste the form address it gives you into `data-action=""` on the form in `we-were-good-at-waiting.html`. Until then, the form tells visitors sign-up isn't open yet.
+3. **Newsletter.** Done. The sign-up form on `we-were-good-at-waiting.html` sends addresses to Kit (form ID 10270072). Kit emails each reader a link to confirm. To test it after launch, sign up with your own address and check that the confirmation email arrives.
 4. **Excerpt.** The first letter on the book page matches Chapter 2 as drafted (with a few paragraphs left out). If you change that letter in Reedsy, update it here too.
 5. **House style.** No em dashes or en dashes on the site either; use hyphens.
 

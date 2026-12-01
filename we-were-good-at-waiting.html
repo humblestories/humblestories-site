@@ -81,14 +81,13 @@
       <h2>Get a note when it's out</h2>
       <p>One short email when <em>We Were Good at Waiting</em> is published, and now and then a letter from the shore. Nothing else.</p>
       <!--
-        TO CONNECT BEFORE LAUNCH: GitHub Pages can't store email addresses itself.
-        Create a free list with a newsletter service (for example Buttondown, MailerLite or Kit),
-        then paste the form address it gives you into data-action below.
-        Leave it empty and the form tells visitors sign-up isn't open yet.
+        Connected to Kit (form "We Were Good at Waiting sign-up", ID 10270072).
+        The address is sent to Kit, which emails the reader a confirmation link.
+        Kit's field name is email_address. The look comes from css/site.css, not from Kit.
       -->
-      <form class="signup" id="signup" data-action="" method="post" novalidate>
+      <form class="signup" id="signup" action="https://app.kit.com/forms/10270072/subscriptions" method="post" novalidate>
         <label for="email">Email address</label>
-        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <input id="email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
         <button type="submit">Notify me</button>
       </form>
       <p class="form-msg" id="form-msg" role="status"></p>
@@ -106,15 +105,40 @@
 <script src="js/beam.js"></script>
 <script>
 (function () {
-  var form = document.getElementById("signup"), msg = document.getElementById("form-msg");
+  var form = document.getElementById("signup");
+  var input = document.getElementById("email");
+  var button = form.querySelector("button");
+  var msg = document.getElementById("form-msg");
+  var done = "Thank you. Please check your inbox and click the link to confirm.";
   form.addEventListener("submit", function (e) {
-    var email = form.email.value.trim();
+    e.preventDefault();
+    var email = input.value.trim();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-      e.preventDefault(); msg.textContent = "Please enter a full email address, like name@example.com."; return;
+      msg.textContent = "Please enter a full email address, like name@example.com.";
+      input.focus();
+      return;
     }
-    var action = form.getAttribute("data-action");
-    if (!action) { e.preventDefault(); msg.textContent = "Sign-up opens closer to the release. Please check back soon."; return; }
-    form.action = action;
+    button.disabled = true;
+    msg.textContent = "Sending\u2026";
+    var data = new FormData();
+    data.append("email_address", email);
+    fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res && res.status === "success") {
+          form.hidden = true;
+          msg.textContent = done;
+        } else {
+          var m = res && res.errors && res.errors.messages && res.errors.messages[0];
+          msg.textContent = m || "That didn't go through. Please check the address and try again.";
+          button.disabled = false;
+        }
+      })
+      .catch(function () {
+        // If the browser blocks the background request, send the form the ordinary way.
+        // Kit then shows its own confirmation page.
+        form.submit();
+      });
   });
 })();
 </script>
