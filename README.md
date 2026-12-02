@@ -16,13 +16,13 @@ The public site for Humble Stories and the novels of Radley Lowell. Plain HTML a
 | `favicon.svg` | The Humble Stories book-and-flame icon in the browser tab (`images/apple-touch-icon.png` is the phone home-screen version) |
 | `CNAME` | Tells GitHub Pages to serve the site at humblestories.com |
 
-## Before launch
+## Status (December 2026)
 
-1. **Author bio.** `radley-lowell.html` has a `TODO` comment where one or two personal lines can go.
-2. **Release date.** The pages say "Coming 2027". On `we-were-good-at-waiting.html` (header badge and **Release**), on the author page and on the home page, change it to the date, and add buy links when you have them.
-3. **Newsletter.** Done. The sign-up form on `we-were-good-at-waiting.html` sends addresses to Kit (form ID 10270072). Kit emails each reader a link to confirm. To test it after launch, sign up with your own address and check that the confirmation email arrives.
-4. **Excerpt.** The first letter on the book page matches Chapter 2 as drafted (with a few paragraphs left out). If you change that letter in Reedsy, update it here too.
-5. **House style.** No em dashes or en dashes on the site either; use hyphens.
+- **Live content:** final book description from the KDP listing, author bio, "Now on Kindle" badges, Kit newsletter form, Humble Stories logo.
+- **Kindle button:** on `we-were-good-at-waiting.html`, put the book's ASIN (the B0... code KDP shows once the book is live) in `data-asin=""`. Until then the button reads "On Kindle this week".
+- **Paperback:** when it's out, add a second button and change "Paperback coming soon" in the buy note and the **Available** line.
+- **House style:** no em dashes or en dashes on the site; use hyphens.
+- **Excerpt:** the first letter on the book page matches Chapter 2 (with a few paragraphs left out).
 
 ## Launch day: putting it on GitHub Pages
 

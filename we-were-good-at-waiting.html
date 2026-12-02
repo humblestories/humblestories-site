@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>We Were Good at Waiting</title>
-<meta name="description" content="We Were Good at Waiting by Radley Lowell. A widower, a hospice nurse, forty unsent letters from 1975, and a November storm on Lake Superior.">
+<meta name="description" content="We Were Good at Waiting by Radley Lowell, an emotional dual-timeline love story set on Lake Superior. Now on Kindle, and free to read with Kindle+.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="We Were Good at Waiting by Radley Lowell">
-<meta property="og:description" content="A widower, a hospice nurse, forty unsent letters from 1975, and a November storm on Lake Superior. Coming 2027.">
+<meta property="og:description" content="Some letters are never sent. Some loves are never chosen. And some lights have to be kept by hand. Now on Kindle.">
 <meta property="og:url" content="https://humblestories.com/we-were-good-at-waiting.html">
 <meta property="og:image" content="https://humblestories.com/images/og-we-were-good-at-waiting.jpg">
 <meta property="og:image:width" content="1200">
@@ -33,10 +33,10 @@
     </nav>
   </header>
   <div class="wrap over">
-    <span class="soon">Coming 2027</span>
+    <span class="soon">Now on Kindle</span>
     <h1 style="margin-top:18px">We Were Good at Waiting</h1>
     <p class="byline">Radley Lowell</p>
-    <p class="tagline">A light saves no one by standing there. Someone has to keep it lit.</p>
+    <p class="tagline">Some letters are never sent. Some loves are never chosen. And some lights have to be kept by hand.</p>
   </div>
 </div>
 
@@ -46,15 +46,20 @@
       <div class="sticky"><img class="cover" src="images/we-were-good-at-waiting-cover.jpg" width="900" height="1350" alt="Cover of We Were Good at Waiting by Radley Lowell: a rusted tin of letters tied with string on a windowsill, a lighthouse across the water at sunset."></div>
       <div>
       <span class="label">The story</span>
-      <p>A year and a half after his wife's death, Will Garrity buys the lighthouse she begged him to come and see. Harrow Point Light has been dark for forty years, and restoring it is the only promise to Claire he can still keep. His sixteen-year-old son hasn't forgiven him for the night she died, and has barely spoken to him since.</p>
-      <p>Behind a wall in the keeper's house, Will finds a rusted tea tin. Inside are forty letters written in 1975 by the keeper's wife to a fisherman she loved and never chose. She never sent a single one.</p>
-      <p>Nora Bellamy has come from Alaska to restore her grandfather's fishing shack down the shore. A hospice nurse who has sat at hundreds of bedsides, she grew up on his stories of this lake, and of a woman he waited for all his life. The letters are the other half of that story. She wants them badly, and she wants nothing to do with the grieving man who found them.</p>
-      <p>As the two of them follow the letters along the shore, from the sea caves to the cliffs and the falls, Will's son slips further away. And a November gale is coming on the anniversary of another storm, the night in 1975 when every light on the shore went out and a keeper's wife had to decide what to save.</p>
+      <p>Will Garrity bought the lighthouse his wife always wanted, a year too late. Now Claire is gone, his sixteen-year-old son won't forgive him, and Will is doing the only thing he knows how to do: build. Then, behind a water-stained wall in the keeper's bedroom, he finds a rusted tin of love letters. They were written in 1975 by the keeper's wife to a man she calls only T.B. None of them was ever sent.</p>
+      <p>Nora Bellamy came from Alaska to restore her late grandfather's fishing shack on the shore of Lake Superior. A hospice nurse, she is tender with the dying and careful with everyone else. She grew up on her grandfather's stories of the hard, good men who fished this shore, and she always sensed something missing from them: a woman he had loved here, whose name he would never say. Nora has spent her life waiting for a love like his, one that arrives certain.</p>
+      <p>As Will and Nora piece together what happened between a lonely keeper's wife and the man she never chose, the past begins to reach into their own lives. And both stories are moving toward the same date: November 10, the night in 1975 a storm took the <em>Edmund Fitzgerald</em>, and the night fifty-one years later when another gale comes in off the lake.</p>
+      <p>Set on Michigan's Upper Peninsula, <em>We Were Good at Waiting</em> is an emotional dual-timeline love story about grief, second chances, and the cost of the words we wait too long to say.</p>
+      <div class="buy" id="buy">
+        <!-- When the Kindle page is live, put the ASIN (the B0... code from KDP) in data-asin. -->
+        <a class="buy-btn" id="buy-kindle" data-asin="" href="#buy">Read it on Kindle</a>
+        <p class="buy-note" id="buy-note">Free to read with Kindle+ (formerly Kindle Unlimited). Paperback coming soon.</p>
+      </div>
       <dl class="facts">
         <div><dt>Setting</dt><dd>Lake Superior, Michigan's Upper Peninsula</dd></div>
         <div><dt>Timelines</dt><dd>1975 and 2026</dd></div>
         <div><dt>Genre</dt><dd>Emotional contemporary romance</dd></div>
-        <div><dt>Release</dt><dd>2027, in paperback and ebook</dd></div>
+        <div><dt>Available</dt><dd>Kindle ebook now. Paperback coming soon.</dd></div>
       </dl>
       </div>
     </div>
@@ -79,8 +84,8 @@
   <section id="newsletter">
     <div class="read">
       <span class="label">Be the first to know</span>
-      <h2>Get a note when it's out</h2>
-      <p>One short email when <em>We Were Good at Waiting</em> is published, and now and then a letter from the shore. Nothing else.</p>
+      <h2>Hear about the next book</h2>
+      <p>A short email when the paperback and the next book are out, and now and then a letter from the shore. Nothing else.</p>
       <!--
         Connected to Kit (form "We Were Good at Waiting sign-up", ID 10270072).
         The address is sent to Kit, which emails the reader a confirmation link.
@@ -104,6 +109,19 @@
 </footer>
 
 <script src="js/beam.js"></script>
+<script>
+(function () {
+  var a = document.getElementById("buy-kindle");
+  var asin = a.getAttribute("data-asin");
+  if (asin) {
+    a.href = "https://www.amazon.com/dp/" + asin;
+  } else {
+    a.textContent = "On Kindle this week";
+    a.classList.add("waiting");
+    a.removeAttribute("href");
+  }
+})();
+</script>
 <script>
 (function () {
   var form = document.getElementById("signup");
