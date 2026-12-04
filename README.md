@@ -19,7 +19,7 @@ The public site for Humble Stories and the novels of Radley Lowell. Plain HTML a
 ## Status (December 2026)
 
 - **Live content:** final book description from the KDP listing, author bio, "Out now" badges, Kit newsletter form, Humble Stories logo.
-- **Amazon links:** Kindle `https://www.amazon.com/dp/B0HTKBNB56`, paperback `https://www.amazon.com/dp/B0HTSTLGWB`. They are on the book page (two buttons) and the home page.
+- **Amazon links:** Kindle `https://www.amazon.com/dp/B0HTKBNB56`, paperback `https://www.amazon.com/dp/B0HTSTLGWB`. They are on the book page (two buttons) and the home page. Amazon author page: `https://www.amazon.com/author/radleylowell` (linked on the author page).
 - **House style:** no em dashes or en dashes on the site; use hyphens.
 - **Excerpt:** the first letter on the book page matches Chapter 2 (with a few paragraphs left out).
 
