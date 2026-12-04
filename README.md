@@ -18,9 +18,8 @@ The public site for Humble Stories and the novels of Radley Lowell. Plain HTML a
 
 ## Status (December 2026)
 
-- **Live content:** final book description from the KDP listing, author bio, "Now on Kindle" badges, Kit newsletter form, Humble Stories logo.
-- **Kindle button:** on `we-were-good-at-waiting.html`, put the book's ASIN (the B0... code KDP shows once the book is live) in `data-asin=""`. Until then the button reads "On Kindle this week".
-- **Paperback:** when it's out, add a second button and change "Paperback coming soon" in the buy note and the **Available** line.
+- **Live content:** final book description from the KDP listing, author bio, "Out now" badges, Kit newsletter form, Humble Stories logo.
+- **Amazon links:** Kindle `https://www.amazon.com/dp/B0HTKBNB56`, paperback `https://www.amazon.com/dp/B0HTSTLGWB`. They are on the book page (two buttons) and the home page.
 - **House style:** no em dashes or en dashes on the site; use hyphens.
 - **Excerpt:** the first letter on the book page matches Chapter 2 (with a few paragraphs left out).
 
