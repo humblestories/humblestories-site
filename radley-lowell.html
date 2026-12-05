@@ -46,7 +46,7 @@
       <span class="label">About</span>
       <p>Radley Lowell writes emotional love stories about ordinary people at their lowest point, and the long way back. His novels are about grief and second chances, about families that break and mend, and about the words we wait too long to say.</p>
       <p>His debut novel, <a href="we-were-good-at-waiting.html"><em>We Were Good at Waiting</em></a>, began on a summer road trip with his wife along the Lake Huron shore, at the top of the Tawas Point Lighthouse, where a volunteer keeper explained how a light is kept. He moved the story north, to the Shipwreck Coast of Lake Superior and the November night in 1975 when the <em>Edmund Fitzgerald</em> went down.</p>
-      <p>For news of the next book, <a href="we-were-good-at-waiting.html#newsletter">join the newsletter</a>, or <a href="https://www.amazon.com/author/radleylowell" rel="noopener">follow Radley Lowell on Amazon</a>.</p>
+      <p>For news of the next book, <a href="#newsletter">join the newsletter</a>, or <a href="https://www.amazon.com/author/radleylowell" rel="noopener">follow Radley Lowell on Amazon</a>.</p>
       </div>
     </div>
   </section>
@@ -64,13 +64,33 @@
       </div>
     </div>
   </section>
+  <section id="newsletter">
+    <div class="read">
+      <span class="label">Radley Lowell's newsletter</span>
+      <h2>Letters from the shore</h2>
+      <p>A short email when there's a new book, and now and then a letter from the shore. Nothing else, and you can leave any time.</p>
+      <!--
+        Radley Lowell's newsletter, on Kit (form ID 10270072). The same form is on the
+        home page, the author page and the book page. Kit emails each reader a link to
+        confirm. Kit's field name is email_address. The look comes from css/site.css.
+        The sending script is js/signup.js.
+      -->
+      <form class="signup" id="signup" action="https://app.kit.com/forms/10270072/subscriptions" method="post" novalidate>
+        <label for="email">Email address</label>
+        <input id="email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <button type="submit">Join</button>
+      </form>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </div>
+  </section>
 </main>
 
 <footer class="site">
   <div class="wrap">
     <span>© 2026 Radley Lowell · <a href="index.html">Humble Stories</a></span>
-    <span><a href="we-were-good-at-waiting.html#newsletter">Join the newsletter</a></span>
+    <span><a href="#newsletter">Join the newsletter</a></span>
   </div>
 </footer>
+<script src="js/signup.js"></script>
 </body>
 </html>

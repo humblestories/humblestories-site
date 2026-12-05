@@ -11,6 +11,7 @@ The public site for Humble Stories and the novels of Radley Lowell. Plain HTML a
 | `we-were-good-at-waiting.html` | Book page, with the sweeping-light header, the blurb, the first letter, and the sign-up form |
 | `404.html` | Page for addresses that don't exist |
 | `css/site.css` | All the styling |
+| `js/signup.js` | Sends newsletter sign-ups to Kit; used by the home, author and book pages |
 | `js/beam.js` | The lighthouse animation on the book page (one white flash every ten seconds) |
 | `images/` | The Humble Stories logo (`humble-stories-logo-*.svg`, `humble-stories-mark-*.svg`), web-sized front cover (large and small), the skiff from the back cover, and `og-we-were-good-at-waiting.jpg`, the picture shown when someone shares a link |
 | `favicon.svg` | The Humble Stories book-and-flame icon in the browser tab (`images/apple-touch-icon.png` is the phone home-screen version) |
@@ -18,7 +19,7 @@ The public site for Humble Stories and the novels of Radley Lowell. Plain HTML a
 
 ## Status (December 2026)
 
-- **Live content:** final book description from the KDP listing, author bio, "Out now" badges, Kit newsletter form, Humble Stories logo.
+- **Live content:** final book description from the KDP listing, author bio, "Out now" badges, Humble Stories logo. Radley Lowell's newsletter (Kit form 10270072) is on the home page, the author page and the book page, each at `#newsletter`. For a second pen name, make a new Kit form and give that author's page its own sign-up.
 - **Amazon links:** Kindle `https://www.amazon.com/dp/B0HTKBNB56`, paperback `https://www.amazon.com/dp/B0HTSTLGWB`. They are on the book page (two buttons) and the home page. Amazon author page: `https://www.amazon.com/author/radleylowell` (linked on the author page).
 - **House style:** no em dashes or en dashes on the site; use hyphens.
 - **Excerpt:** the first letter on the book page matches Chapter 2 (with a few paragraphs left out).
